@@ -407,6 +407,12 @@
         padding: 20px;
       }
     }
+      /* Casas de prueba (Rezzerva demo) */
+    .test-house { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+    .test-house .photo { height: 170px; display: flex; align-items: flex-end; padding: 14px; color: #fff; font-weight: 600; }
+    .test-house .body { padding: 20px 22px 22px; }
+    .test-house .meta { margin: 8px 0 14px; font-size: 0.9rem; color: var(--muted); }
+    .test-house .tag { display: inline-block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: .06em; background: var(--green-soft); color: var(--green-dark); border-radius: var(--radius-pill); padding: 3px 10px; }
   </style>
 </head>
 <body>
@@ -512,6 +518,47 @@
     </p>
   </article>
 </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASAS DE PRUEBA (Rezzerva) — borrar esta sección cuando estén las casas reales -->
+    <section class="section" id="casas-prueba">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Casas de prueba</h2>
+          <p>Ejemplos para ver cómo se muestra el widget de reservas de Rezzerva.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card test-house">
+            <div class="photo" style="background: linear-gradient(135deg, #0b3e1f,#2f7a4c);">Foto de ejemplo</div>
+            <div class="body">
+              <span class="tag">Prueba</span>
+              <h3 style="margin-top:10px;">Casa Prueba 1 — Ocean View Villa</h3>
+              <p class="meta">3 dorm · 6 huéspedes · piscina</p>
+              <div data-rezzerva data-tenant="stayhosting" data-kind="hotel" data-lang="es" data-adults="2" data-title="Casa Prueba 1 — Ocean View Villa" data-accent="#1f5a34"></div>
+            </div>
+          </article>
+
+          <article class="card test-house">
+            <div class="photo" style="background: linear-gradient(135deg, #1f5a34,#c9a46a);">Foto de ejemplo</div>
+            <div class="body">
+              <span class="tag">Prueba</span>
+              <h3 style="margin-top:10px;">Casa Prueba 2 — Surf Bungalow</h3>
+              <p class="meta">1 dorm · 2 huéspedes · 3 min a la playa</p>
+              <div data-rezzerva data-tenant="stayhosting" data-kind="hotel" data-lang="es" data-adults="2" data-title="Casa Prueba 2 — Surf Bungalow" data-accent="#1f5a34"></div>
+            </div>
+          </article>
+
+          <article class="card test-house">
+            <div class="photo" style="background: linear-gradient(135deg, #17321f,#5e8f6b);">Foto de ejemplo</div>
+            <div class="body">
+              <span class="tag">Prueba</span>
+              <h3 style="margin-top:10px;">Casa Prueba 3 — Jungle House</h3>
+              <p class="meta">2 dorm · 4 huéspedes · vista a la selva</p>
+              <div data-rezzerva data-tenant="stayhosting" data-kind="hotel" data-lang="es" data-adults="4" data-title="Casa Prueba 3 — Jungle House" data-accent="#1f5a34"></div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
